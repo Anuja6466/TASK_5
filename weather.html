@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌤 Weather Dashboard</h1>
+      <div class="search-section">
+        <input type="text" id="city-input" placeholder="Enter city name..." />
+        <button id="search-btn">Search</button>
+        <button id="location-btn">📍 Current Location</button>
+        <button id="toggle-btn">°C / °F</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Current Weather Card -->
+      <div class="weather-card" id="current-weather" hidden>
+        <h2 id="city-name"></h2>
+        <p id="city-time"></p>
+        <img id="weather-icon" src="" alt="Weather Icon">
+        <p id="temperature"></p>
+        <p id="feels-like"></p>
+        <p id="description"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+        <p id="sunrise"></p>
+        <p id="sunset"></p>
+      </div>
+
+      <!-- Forecast Cards -->
+      <div class="forecast-container" id="forecast" hidden>
+        <!-- JS will inject forecast cards here -->
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
